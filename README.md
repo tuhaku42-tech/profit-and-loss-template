@@ -6,9 +6,9 @@ A free monthly profit and loss statement you can fill in in minutes.
 
 ## Get it
 
-- Free / pay what you want: [Simple Profit & Loss Template (Lite)](https://tuhaku.gumroad.com/l/pnl-free)
-- Full version: [Profit & Loss + Budget vs Actual Template](https://tuhaku.gumroad.com/l/pnl-budget)
-- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+- Free / pay what you want: [Simple Profit & Loss Template (Lite)](https://gumroad.com/l/pnl-free)
+- Full version: [Profit & Loss + Budget vs Actual Template](https://gumroad.com/l/pnl-budget)
+- All four templates: [Finance Toolkit](https://gumroad.com/l/finance-toolkit) ($49)
 
 ## Download
 
@@ -40,19 +40,19 @@ Type your monthly income, cost of sales and expenses. Totals, gross profit, net 
 
 ![Full version preview (sample data, fictional)](images/full-version.png)
 
-Get it on Gumroad: **https://tuhaku.gumroad.com** (instant download).
+Get it on Gumroad: **https://gumroad.com/l/finance-toolkit** (instant download).
 
 ## FAQ
 
 **What does the full version add?**  
-A transaction log that builds the P&L for you, a monthly budget, year-to-date budget vs actual with flags, a dashboard and a chart. $12 at the Gumroad store (https://tuhaku.gumroad.com).
+A transaction log that builds the P&L for you, a monthly budget, year-to-date budget vs actual with flags, a dashboard and a chart. $12 at the Gumroad store (https://gumroad.com/l/finance-toolkit).
 
 **Advice?**  
 For planning only, not tax, legal or investment advice.
 
 ## License
 
-Free under [CC BY 4.0](LICENSE). Credit with a link to https://tuhaku.gumroad.com.
+Free under [CC BY 4.0](LICENSE). Credit with a link to https://gumroad.com/l/finance-toolkit.
 
 ---
 
