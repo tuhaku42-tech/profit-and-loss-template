@@ -4,6 +4,12 @@ A free monthly profit and loss statement you can fill in in minutes.
 
 ![Preview of the free template (sample data, fictional)](images/preview.png)
 
+## Get it
+
+- Free / pay what you want: [Simple Profit & Loss Template (Lite)](https://tuhaku.gumroad.com/l/pnl-free)
+- Full version: [Profit & Loss + Budget vs Actual Template](https://tuhaku.gumroad.com/l/pnl-budget)
+- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+
 ## Download
 
 - **[Download Simple-Profit-Loss-Template-LITE.xlsx](Simple-Profit-Loss-Template-LITE.xlsx)** (click the file, then the download button), or clone this repo.
